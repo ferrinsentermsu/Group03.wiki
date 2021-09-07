@@ -1,4 +1,4 @@
-Group03 Meetings:
+Meetings:
 
 9/7/2021: 3:45PM -
 Total minutes: 
